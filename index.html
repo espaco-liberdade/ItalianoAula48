@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Passaporte Italiano - Aula 48</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Lora:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #fcfcfc;
+      color: #333;
+      line-height: 1.7;
+      padding: 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    h1, h2, h3, h4 {
+      font-family: 'Lora', serif;
+    }
+    h1 {
+      text-align: center;
+      font-size: 2.5em;
+      margin-bottom: 30px;
+      padding: 15px;
+      border-radius: 8px;
+      background: linear-gradient(90deg, #008C45 0%, #F4F5F0 50%, #CD212A 100%);
+      color: #333;
+      border: 1px solid #ddd;
+    }
+    h2 {
+      color: #005a2c; /* Verde escuro */
+      border-bottom: 2px solid #CD212A; /* Vermelho */
+      padding-bottom: 5px;
+      margin-top: 40px;
+    }
+    h3 {
+      color: #b21b22; /* Vermelho escuro */
+    }
+    code {
+      background: #eef8f2;
+      padding: 3px 7px;
+      border-radius: 5px;
+      font-size: 0.95em;
+      border: 1px solid #d0e8d9;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 25px 0;
+      font-size: 1em;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    th, td {
+      border: 1px solid #ddd;
+      padding: 12px;
+      text-align: left;
+      vertical-align: middle;
+    }
+    th {
+      background-color: #008C45; /* Verde */
+      color: white;
+      font-weight: 600;
+    }
+    tr:nth-child(even) {
+      background-color: #f8f8f8;
+    }
+    /* Estilo atualizado para o botão de áudio */
+    .audio-btn {
+      background: none;
+      border: none;
+      cursor: pointer;
+      font-size: 1.3em;
+      color: #CD212A;
+      transition: transform 0.2s;
+      padding: 0;
+      margin-left: 5px;
+      vertical-align: middle;
+    }
+    .audio-btn:hover {
+        transform: scale(1.2);
+    }
+    .nota-gramatical, .nota-dica, .bloco-cultural {
+      background: #fdfbeA;
+      border-left: 5px solid #008C45; /* Verde */
+      padding: 15px 20px;
+      margin: 25px 0;
+      border-radius: 0 8px 8px 0;
+    }
+    .nota-dica { border-left-color: #CD212A; background: #fff0f1; }
+    .bloco-cultural { border-left-color: #005a2c; background: #eef8f2; }
+    .secao-exercicios {
+      background-color: #f4f9ff;
+      padding: 20px;
+      border-radius: 8px;
+      margin: 25px 0;
+      border: 1px solid #d1e3ff;
+    }
+    .exercise-list li { margin-bottom: 15px; }
+    .pronuncia-guia {
+        font-style: italic;
+        color: #555;
+    }
+    .ipa {
+        font-family: 'Courier New', Courier, monospace;
+        color: #444;
+    }
+    .gabarito-section {
+        background-color: #fff8e1;
+        border: 1px solid #ffecb3;
+        padding: 20px;
+        margin-top: 40px;
+        border-radius: 8px;
+    }
+  </style>
+  <script>
+    function playAudio(text) {
+      if ('speechSynthesis' in window) {
+        // Cancela qualquer áudio anterior
+        window.speechSynthesis.cancel();
+
+        const utterance = new SpeechSynthesisUtterance(text);
+        utterance.lang = 'it-IT'; // Define o idioma para Italiano
+        utterance.rate = 0.9; // Velocidade um pouco mais natural (opcional)
+
+        // Tenta encontrar uma voz italiana específica (opcional, mas melhora a qualidade se disponível)
+        const voices = window.speechSynthesis.getVoices();
+        const italianVoice = voices.find(voice => voice.lang.includes('it'));
+        if (italianVoice) {
+            utterance.voice = italianVoice;
+        }
+
+        window.speechSynthesis.speak(utterance);
+      } else {
+        alert("Desculpe, seu navegador não suporta a reprodução automática de áudio.");
+      }
+    }
+    
+    // Carrega as vozes assim que estiverem disponíveis (correção para alguns navegadores)
+    window.speechSynthesis.onvoiceschanged = function() {
+        window.speechSynthesis.getVoices();
+    };
+  </script>
+</head>
+<body>
+
+<h1>📘 Aula 48: Uma Noite na Ópera 🇮🇹<br>(Una Serata all'Opera)</h1>
+
+<!-- Introdução -->
+<h2>1. Introdução</h2>
+<p><em>Ciao!</em> Bem-vindo(a) à aula 48. A ópera é uma das maiores contribuições da Itália para a cultura mundial. Compreendê-la significa ir além da gramática do dia a dia e mergulhar em um universo de paixão, drama e beleza. Nesta aula, vamos explorar a <strong>Cultura Clássica</strong> através da ópera. O foco será na <strong>linguagem poética e figurada</strong>, analisando trechos de <strong>libretos</strong> famosos. Esta é uma habilidade de nível C2: a capacidade de interpretar textos não literais, reconhecer metáforas e apreciar as nuances da língua em sua forma mais artística. Ao final, você terá as ferramentas para apreciar uma ópera não apenas com os ouvidos, mas também com a mente. <em>Siamo pronti ad alzare il sipario?</em> (Estamos prontos para levantar a cortina?)</p>
+
+<!-- Vocabulário -->
+<h2>2. Vocabulário-chave: O Mundo da Ópera</h2>
+<table>
+  <tr>
+    <th>Italiano + Áudio</th>
+    <th>Tradução / Pronúncia</th>
+    <th>Italiano + Áudio</th>
+    <th>Tradução / Pronúncia</th>
+  </tr>
+  <tr>
+    <td><strong>L'opera</strong> <button class="audio-btn" onclick="playAudio('L\'opera')">🔊</button></td>
+    <td>A ópera<br><span class="ipa">/ˈlɔ.pe.ra/</span><br><span class="pronuncia-guia">(LÓ-pe-ra)</span></td>
+    <td><strong>Il soprano</strong> <button class="audio-btn" onclick="playAudio('Il soprano')">🔊</button></td>
+    <td>A soprano<br><span class="ipa">/il soˈpra.no/</span><br><span class="pronuncia-guia">(Il so-PRÁ-no)</span></td>
+  </tr>
+  <tr>
+    <td><strong>Il libretto</strong> <button class="audio-btn" onclick="playAudio('Il libretto')">🔊</button></td>
+    <td>O libreto (texto da ópera)<br><span class="ipa">/il liˈbret.to/</span><br><span class="pronuncia-guia">(Il li-BRÉT-to)</span></td>
+    <td><strong>Il tenore</strong> <button class="audio-btn" onclick="playAudio('Il tenore')">🔊</button></td>
+    <td>O tenor<br><span class="ipa">/il teˈno.re/</span><br><span class="pronuncia-guia">(Il te-NÔ-re)</span></td>
+  </tr>
+  <tr>
+    <td><strong>L'aria</strong> <button class="audio-btn" onclick="playAudio('L\'aria')">🔊</button></td>
+    <td>A ária (canção para solista)<br><span class="ipa">/ˈla.rja/</span><br><span class="pronuncia-guia">(LÁ-ria)</span></td>
+    <td><strong>Il baritono</strong> <button class="audio-btn" onclick="playAudio('Il baritono')">🔊</button></td>
+    <td>O barítono<br><span class="ipa">/il baˈri.to.no/</span><br><span class="pronuncia-guia">(Il ba-RÍ-to-no)</span></td>
+  </tr>
+    <tr>
+    <td><strong>Il duetto</strong> <button class="audio-btn" onclick="playAudio('Il duetto')">🔊</button></td>
+    <td>O dueto<br><span class="ipa">/il duˈet.to/</span><br><span class="pronuncia-guia">(Il du-ÉT-to)</span></td>
+    <td><strong>Il basso</strong> <button class="audio-btn" onclick="playAudio('Il basso')">🔊</button></td>
+    <td>O baixo<br><span class="ipa">/il ˈbas.so/</span><br><span class="pronuncia-guia">(Il BÁS-so)</span></td>
+  </tr>
+  <tr>
+    <td><strong>Il coro</strong> <button class="audio-btn" onclick="playAudio('Il coro')">🔊</button></td>
+    <td>O coro<br><span class="ipa">/il ˈkɔ.ro/</span><br><span class="pronuncia-guia">(Il CÓ-ro)</span></td>
+    <td><strong>L'orchestra</strong> <button class="audio-btn" onclick="playAudio('L\'orchestra')">🔊</button></td>
+    <td>A orquestra<br><span class="ipa">/lorˈkɛ.stra/</span><br><span class="pronuncia-guia">(Lor-KÉS-tra)</span></td>
+  </tr>
+   <tr>
+    <td><strong>Il teatro dell'opera</strong> <button class="audio-btn" onclick="playAudio('Il teatro dell\'opera')">🔊</button></td>
+    <td>O teatro de ópera<br><span class="ipa">/il teˈa.tro delˈlɔ.pe.ra/</span><br><span class="pronuncia-guia">(Il te-Á-tro del-LÓ-pe-ra)</span></td>
+    <td><strong>Il direttore d'orchestra</strong> <button class="audio-btn" onclick="playAudio('Il direttore d\'orchestra')">🔊</button></td>
+    <td>O maestro<br><span class="ipa">/il di.retˈto.re dorˈkɛ.stra/</span><br><span class="pronuncia-guia">(Il di-ret-TÔ-re dor-KÉS-tra)</span></td>
+  </tr>
+   <tr>
+    <td><strong>Il palcoscenico</strong> <button class="audio-btn" onclick="playAudio('Il palcoscenico')">🔊</button></td>
+    <td>O palco<br><span class="ipa">/il pal.koʃˈʃɛ.ni.ko/</span><br><span class="pronuncia-guia">(Il pal-co-SHÊ-ni-co)</span></td>
+    <td><strong>La trama</strong> <button class="audio-btn" onclick="playAudio('La trama')">🔊</button></td>
+    <td>O enredo<br><span class="ipa">/la ˈtra.ma/</span><br><span class="pronuncia-guia">(La TRÁ-ma)</span></td>
+  </tr>
+   <tr>
+    <td><strong>L'atto</strong> <button class="audio-btn" onclick="playAudio('L\'atto')">🔊</button></td>
+    <td>O ato<br><span class="ipa">/ˈlat.to/</span><br><span class="pronuncia-guia">(LÁT-to)</span></td>
+    <td><strong>La scenografia</strong> <button class="audio-btn" onclick="playAudio('La scenografia')">🔊</button></td>
+    <td>A cenografia<br><span class="ipa">/la ʃe.no.ɡraˈfi.a/</span><br><span class="pronuncia-guia">(La she-no-gra-FÍ-a)</span></td>
+  </tr>
+    <tr>
+    <td><strong>La scena</strong> <button class="audio-btn" onclick="playAudio('La scena')">🔊</button></td>
+    <td>A cena<br><span class="ipa">/la ˈʃɛ.na/</span><br><span class="pronuncia-guia">(La SHÊ-na)</span></td>
+    <td><strong>Il costume</strong> <button class="audio-btn" onclick="playAudio('Il costume')">🔊</button></td>
+    <td>O figurino<br><span class="ipa">/il koˈstu.me/</span><br><span class="pronuncia-guia">(Il cos-TÚ-me)</span></td>
+  </tr>
+    <tr>
+    <td><strong>Gli applausi</strong> <button class="audio-btn" onclick="playAudio('Gli applausi')">🔊</button></td>
+    <td>Os aplausos<br><span class="ipa">/ʎi apˈplau.zi/</span><br><span class="pronuncia-guia">(Lhi ap-PLÁU-zi)</span></td>
+    <td><strong>Il melodramma</strong> <button class="audio-btn" onclick="playAudio('Il melodramma')">🔊</button></td>
+    <td>O melodrama<br><span class="ipa">/il me.loˈdram.ma/</span><br><span class="pronuncia-guia">(Il me-lo-DRÁM-ma)</span></td>
+  </tr>
+</table>
+
+<!-- Gramática Essencial -->
+<h2>3. Analisi Stilistica: Il Linguaggio Poetico e Figurato</h2>
+<div class="nota-gramatical">
+  <h4>💡 Cos'è il Linguaggio Figurato?</h4>
+  <p>A linguagem figurada (ou poética) usa palavras de uma forma que se desvia de sua ordem ou significado literal para criar um efeito mais complexo ou poderoso. Os libretos de ópera são ricos em linguagem figurada para expressar as emoções intensas dos personagens.</p>
+  
+  <h4>Figure Retoriche Comuni (Figuras de Linguagem Comuns)</h4>
+   <table>
+    <tr><th>Figura Retorica</th><th>Definizione</th><th>Esempio da un Libretto d'Opera</th></tr>
+    <tr>
+        <td><strong>La Metafora</strong> (A Metáfora)</td>
+        <td>Uma comparação implícita entre duas coisas diferentes, sem usar "come" ou "quale".</td>
+        <td>"Questa donna è <strong>un angelo</strong>." (<em>La Traviata</em>) - A mulher não é literalmente um anjo, mas é comparada a um por sua pureza.</td>
+    </tr>
+    <tr>
+        <td><strong>La Similitudine</strong> (A Símile)</td>
+        <td>Uma comparação explícita, usando palavras como <strong>come</strong>, <strong>sembra</strong>, <strong>tale e quale</strong>.</td>
+        <td>"E lucevan le stelle... e olezzava la terra... stridea l'uscio dell'orto... e un passo sfiorava la rena... Entrava ella, fragrante, mi cadea fra le braccia." (<em>Tosca</em>) - A descrição evoca uma cena vívida através de sensações. A mulher é <strong>fragrante come un fiore</strong> (implícito).</td>
+    </tr>
+     <tr>
+        <td><strong>L'Iperbole</strong> (A Hipérbole)</td>
+        <td>Um exagero deliberado para dar ênfase.</td>
+        <td>"Di gelo e di foco, di speme e d'amor, quest'anima è piena, trabocca il mio cor!" (<em>Rigoletto</em>) - O coração está "transbordando" de emoções.</td>
+    </tr>
+     <tr>
+        <td><strong>L'Inversione</strong> (A Inversão)</td>
+        <td>A inversão da ordem normal das palavras (Sujeito-Verbo-Objeto) para criar um efeito poético ou dar ênfase a uma palavra específica.</td>
+        <td>"<strong>Celeste Aida</strong>, forma divina..." (<em>Aida</em>) - Em vez de "Aida celeste", a inversão torna a frase mais solene e poética.</td>
+    </tr>
+     <tr>
+        <td><strong>L'Apostrofe</strong> (A Apóstrofe)</td>
+        <td>Dirigir-se diretamente a uma pessoa ausente, a um objeto inanimado ou a uma ideia abstrata.</td>
+        <td>"<strong>O cieli azzurri</strong>, o dolci aure native..." (<em>Aida</em>) - A personagem se dirige diretamente aos "céus azuis" de sua pátria.</td>
+    </tr>
+  </table>
+  <p>Reconhecer estas figuras de linguagem é essencial para ir além da tradução literal e compreender o verdadeiro significado e a emoção de uma ária.</p>
+</div>
+
+<!-- Frases Essenciais -->
+<h2>4. Frases Essenciais para o Dia a Dia</h2>
+<table>
+    <tr><th>Italiano + Áudio</th><th>Pronúncia (IPA / Simplificada)</th><th>Tradução</th></tr>
+    <tr><td>1. Stasera andiamo a vedere un'opera di Verdi alla Scala. <button class="audio-btn" onclick="playAudio('Stasera andiamo a vedere un\'opera di Verdi alla Scala.')">🔊</button></td><td><span class="ipa">/staˈse.ra anˈdja.mo a veˈde.re uˈnɔ.pe.ra di ˈver.di ˈal.la ˈska.la/</span><br><span class="pronuncia-guia">(Sta-SÊ-ra an-DIÁ-mo a ve-DÊ-re u-NÓ-pe-ra di VÉR-di ÁL-la SCÁ-la)</span></td><td>Esta noite vamos ver uma ópera de Verdi no La Scala.</td></tr>
+    <tr><td>2. Hai già letto il libretto per capire la trama? <button class="audio-btn" onclick="playAudio('Hai già letto il libretto per capire la trama?')">🔊</button></td><td><span class="ipa">/ˈai ˈdʒa ˈlɛt.to il liˈbret.to per kaˈpi.re la ˈtra.ma/</span><br><span class="pronuncia-guia">(Ái djá LÉT-to il li-BRÉT-to per ca-PÍ-re la TRÁ-ma?)</span></td><td>Você já leu o libreto para entender o enredo?</td></tr>
+    <tr><td>3. No, ma spero che ci siano i sottotitoli. <button class="audio-btn" onclick="playAudio('No, ma spero che ci siano i sottotitoli.')">🔊</button></td><td><span class="ipa">/ˈnɔ ma ˈspɛ.ro ke tʃi ˈsi.a.no i sot.toˈti.to.li/</span><br><span class="pronuncia-guia">(Nó, ma SPÉ-ro ke tchi SÍ-a-no i sot-to-TÍ-to-li)</span></td><td>Não, mas espero que haja legendas.</td></tr>
+    <tr><td>4. La scenografia di questo spettacolo è un capolavoro. <button class="audio-btn" onclick="playAudio('La scenografia di questo spettacolo è un capolavoro.')">🔊</button></td><td><span class="ipa">/la ʃe.no.ɡraˈfi.a di ˈkwe.sto spetˈta.ko.lo ɛ un ka.po.laˈvo.ro/</span><br><span class="pronuncia-guia">(La she-no-gra-FÍ-a di QUÊS-to spet-TÁ-co-lo é un ca-po-la-VÔ-ro)</span></td><td>A cenografia deste espetáculo é uma obra-prima.</td></tr>
+    <tr><td>5. Il soprano ha una voce che è un angelo. (Metafora) <button class="audio-btn" onclick="playAudio('Il soprano ha una voce che è un angelo.')">🔊</button></td><td><span class="ipa">/il soˈpra.no a ˈu.na ˈvo.tʃe ke ɛ uˈnan.dʒe.lo/</span><br><span class="pronuncia-guia">(Il so-PRÁ-no á Ú-na VÔ-tche ke é u-NÁN-dje-lo)</span></td><td>A soprano tem uma voz que é um anjo. (Metáfora)</td></tr>
+    <tr><td>6. La sua voce è dolce come il miele. (Similitudine) <button class="audio-btn" onclick="playAudio('La sua voce è dolce come il miele.')">🔊</button></td><td><span class="ipa">/la ˈsu.a ˈvo.tʃe ɛ ˈdol.tʃe ˈko.me il ˈmjɛ.le/</span><br><span class="pronuncia-guia">(La SÚ-a VÔ-tche é DÓL-tche CÔ-me il MIÉ-le)</span></td><td>A voz dela é doce como o mel. (Símile)</td></tr>
+    <tr><td>7. Quando canta, piango un fiume di lacrime. (Iperbole) <button class="audio-btn" onclick="playAudio('Quando canta, piango un fiume di lacrime.')">🔊</button></td><td><span class="ipa">/ˈkwan.do ˈkan.ta ˈpjan.ɡo un ˈfju.me di ˈla.kri.me/</span><br><span class="pronuncia-guia">(QUÁN-do CÁN-ta, PIÁN-go un FIÚ-me di LÁ-cri-me)</span></td><td>Quando ela canta, choro um rio de lágrimas. (Hipérbole)</td></tr>
+    <tr><td>8. "Vissi d'arte, vissi d'amore..." (Inversione) <button class="audio-btn" onclick="playAudio('Vissi d\'arte, vissi d\'amore...')">🔊</button></td><td><span class="ipa">/ˈvis.si ˈdar.te ˈvis.si daˈmo.re/</span><br><span class="pronuncia-guia">(VÍS-si DÁR-te, VÍS-si da-MÔ-re)</span></td><td>"De arte vivi, de amor vivi..." (Inversão)</td></tr>
+    <tr><td>9. Il direttore d'orchestra è stato bravissimo. <button class="audio-btn" onclick="playAudio('Il direttore d\'orchestra è stato bravissimo.')">🔊</button></td><td><span class="ipa">/il di.retˈto.re dorˈkɛ.stra ɛ ˈsta.to braˈvis.si.mo/</span><br><span class="pronuncia-guia">(Il di-ret-TÔ-re dor-KÉS-tra é STÁ-to bra-VÍS-si-mo)</span></td><td>O maestro foi excelente.</td></tr>
+    <tr><td>10. E il coro? L'hai trovato un po' debole? <button class="audio-btn" onclick="playAudio('E il coro? L\'hai trovato un po\' debole?')">🔊</button></td><td><span class="ipa">/e il ˈkɔ.ro lai troˈva.to um pɔ ˈde.bo.le/</span><br><span class="pronuncia-guia">(E il CÓ-ro? Lái tro-VÁ-to um pó DÉ-bo-le?)</span></td><td>E o coro? Você o achou um pouco fraco?</td></tr>
+    <tr><td>11. La trama di quest'opera è un vero melodramma. <button class="audio-btn" onclick="playAudio('La trama di quest\'opera è un vero melodramma.')">🔊</button></td><td><span class="ipa">/la ˈtra.ma di kweˈstɔ.pe.ra ɛ un ˈve.ro me.loˈdram.ma/</span><br><span class="pronuncia-guia">(La TRÁ-ma di ques-TÓ-pe-ra é um VÊ-ro me-lo-DRÁM-ma)</span></td><td>O enredo desta ópera é um verdadeiro melodrama.</td></tr>
+    <tr><td>12. Penso che la scena finale sia stata molto commovente. <button class="audio-btn" onclick="playAudio('Penso che la scena finale sia stata molto commovente.')">🔊</button></td><td><span class="ipa">/ˈpɛn.so ke la ˈʃɛ.na fiˈna.le ˈsi.a ˈsta.ta ˈmol.to kom.moˈvɛn.te/</span><br><span class="pronuncia-guia">(PÊN-so ke la SHÊ-na fi-NÁ-le SÍ-a STÁ-ta MÓL-to com-mo-VÊN-te)</span></td><td>Acho que a cena final tenha sido muito comovente.</td></tr>
+    <tr><td>13. Alla fine dello spettacolo, gli applausi non finivano mai. <button class="audio-btn" onclick="playAudio('Alla fine dello spettacolo, gli applausi non finivano mai.')">🔊</button></td><td><span class="ipa">/ˈal.la ˈfi.ne ˈdel.lo spetˈta.ko.lo ʎi apˈplau.zi non fiˈni.va.no ˈmai/</span><br><span class="pronuncia-guia">(ÁL-la FÍ-ne DÉL-lo spet-TÁ-co-lo, lhi ap-PLÁU-zi non fi-NÍ-va-no mái)</span></td><td>No final do espetáculo, os aplausos nunca terminavam.</td></tr>
+    <tr><td>14. L'interpretazione del tenore è stata indimenticabile. <button class="audio-btn" onclick="playAudio('L\'interpretazione del tenore è stata indimenticabile.')">🔊</button></td><td><span class="ipa">/lin.ter.pre.tatˈtsjo.ne del teˈno.re ɛ ˈsta.ta in.di.men.tiˈka.bi.le/</span><br><span class="pronuncia-guia">(Lin-ter-pre-ta-TSIÔ-ne del te-NÔ-re é STÁ-ta in-di-men-ti-CÁ-bi-le)</span></td><td>A interpretação do tenor foi inesquecível.</td></tr>
+    <tr><td>15. I costumi erano magnifici, sembravano di un'altra epoca. <button class="audio-btn" onclick="playAudio('I costumi erano magnifici, sembravano di un\'altra epoca.')">🔊</button></td><td><span class="ipa">/i koˈstu.mi ˈɛ.ra.no maɲˈɲi.fi.tʃi semˈbra.va.no di uˈnal.tra ˈɛ.po.ka/</span><br><span class="pronuncia-guia">(I cos-TÚ-mi É-ra-no ma-ÑÍ-fi-tchi, sem-BRÁ-va-no di u-NÁL-tra É-po-ca)</span></td><td>Os figurinos eram magníficos, pareciam de outra época.</td></tr>
+    <tr><td>16. Quest'aria è il cuore dell'opera. <button class="audio-btn" onclick="playAudio('Quest\'aria è il cuore dell\'opera.')">🔊</button></td><td><span class="ipa">/kweˈsta.rja ɛ il ˈkwɔ.re delˈlɔ.pe.ra/</span><br><span class="pronuncia-guia">(Ques-TÁ-ria é il CUÔ-re del-LÓ-pe-ra)</span></td><td>Esta ária é o coração da ópera.</td></tr>
+    <tr><td>17. La musica di Puccini evoca sempre grandi emozioni. <button class="audio-btn" onclick="playAudio('La musica di Puccini evoca sempre grandi emozioni.')">🔊</button></td><td><span class="ipa">/la ˈmu.zi.ka di putˈtʃi.ni ˈɛ.vo.ka ˈsɛm.pre ˈɡran.di e.motˈtsjo.ni/</span><br><span class="pronuncia-guia">(La MÚ-zi-ca di Pu-TCHÍ-ni É-vo-ca SÊM-pre GRÁN-di e-mo-TSIÔ-ni)</span></td><td>A música de Puccini evoca sempre grandes emoções.</td></tr>
+    <tr><td>18. Credo che la protagonista femminile simboleggi la libertà. <button class="audio-btn" onclick="playAudio('Credo che la protagonista femminile simboleggi la libertà.')">🔊</button></td><td><span class="ipa">/ˈkre.do ke la pro.ta.ɡoˈni.sta fem.miˈni.le sim.boˈled.dʒi la li.berˈta/</span><br><span class="pronuncia-guia">(CRÊ-do ke la pro-ta-go-NÍS-ta fem-mi-NÍ-le sim-bo-LÉ-dji la li-ber-TÁ)</span></td><td>Acredito que a protagonista feminina simbolize a liberdade.</td></tr>
+    <tr><td>19. L'uso della luce sul palcoscenico era molto efficace. <button class="audio-btn" onclick="playAudio('L\'uso della luce sul palcoscenico era molto efficace.')">🔊</button></td><td><span class="ipa">/ˈlu.zo ˈdel.la ˈlu.tʃe sul pal.koʃˈʃɛ.ni.ko ˈɛ.ra ˈmol.to ef.fiˈka.tʃe/</span><br><span class="pronuncia-guia">(LÚ-zo DÉL-la LÚ-tche sul pal-co-SHÊ-ni-co É-ra MÓL-to ef-fi-CÁ-tche)</span></td><td>O uso da luz no palco era muito eficaz.</td></tr>
+    <tr><td>20. Vorrei tanto rivedere quest'opera. <button class="audio-btn" onclick="playAudio('Vorrei tanto rivedere quest\'opera.')">🔊</button></td><td><span class="ipa">/vorˈrɛi ˈtan.to ri.veˈde.re kweˈstɔ.pe.ra/</span><br><span class="pronuncia-guia">(Vor-RÉI TÁN-to ri-ve-DÊ-re ques-TÓ-pe-ra)</span></td><td>Eu gostaria muito de rever esta ópera.</td></tr>
+    <tr><td>21. Il libretto usa un linguaggio arcaico e molto poetico. <button class="audio-btn" onclick="playAudio('Il libretto usa un linguaggio arcaico e molto poetico.')">🔊</button></td><td><span class="ipa">/il liˈbret.to ˈu.za un liŋˈɡwad.dʒo arˈka.i.ko e ˈmol.to poˈɛ.ti.ko/</span><br><span class="pronuncia-guia">(Il li-BRÉT-to ú-za un lin-GUÁ-djo ar-CÁ-i-co e MÓL-to po-É-ti-co)</span></td><td>O libreto usa uma linguagem arcaica e muito poética.</td></tr>
+    <tr><td>22. Il personaggio principale è un eroe tragico. <button class="audio-btn" onclick="playAudio('Il personaggio principale è un eroe tragico.')">🔊</button></td><td><span class="ipa">/il per.soˈnad.dʒo prin.tʃiˈpa.le ɛ un eˈrɔ.e ˈtra.dʒi.ko/</span><br><span class="pronuncia-guia">(Il per-so-NÁ-djo prin-tchi-PÁ-le é un e-RÓ-e TRÁ-dji-co)</span></td><td>O personagem principal é um herói trágico.</td></tr>
+    <tr><td>23. La sua morte alla fine del terzo atto è straziante. <button class="audio-btn" onclick="playAudio('La sua morte alla fine del terzo atto è straziante.')">🔊</button></td><td><span class="ipa">/la ˈsu.a ˈmɔr.te ˈal.la ˈfi.ne del ˈtɛr.tso ˈat.to ɛ stratˈtsjan.te/</span><br><span class="pronuncia-guia">(La SÚ-a MÓR-te ÁL-la FÍ-ne del TÉR-tso ÁT-to é stra-TSIÁN-te)</span></td><td>A morte dele no final do terceiro ato é dilacerante.</td></tr>
+    <tr><td>24. L'orchestra ha suonato in modo impeccabile. <button class="audio-btn" onclick="playAudio('L\'orchestra ha suonato in modo impeccabile.')">🔊</button></td><td><span class="ipa">/lorˈkɛ.stra a swoˈna.to im mo.do im.pekˈka.bi.le/</span><br><span class="pronuncia-guia">(Lor-KÉS-tra á suo-NÁ-to im mó-do im-pec-CÁ-bi-le)</span></td><td>A orquestra tocou de forma impecável.</td></tr>
+    <tr><td>25. Il duetto d'amore era il momento più atteso. <button class="audio-btn" onclick="playAudio('Il duetto d\'amore era il momento più atteso.')">🔊</button></td><td><span class="ipa">/il duˈet.to daˈmo.re ˈɛ.ra il moˈmen.to ˈpju atˈte.zo/</span><br><span class="pronuncia-guia">(Il du-ÉT-to da-MÔ-re É-ra il mo-MÉN-to piú at-TÊ-zo)</span></td><td>O dueto de amor era o momento mais esperado.</td></tr>
+    <tr><td>26. Penso che la regia fosse un po' troppo moderna per quest'opera. <button class="audio-btn" onclick="playAudio('Penso che la regia fosse un po\' troppo moderna per quest\'opera.')">🔊</button></td><td><span class="ipa">/ˈpɛn.so ke la reˈdʒi.a ˈfos.se um pɔ ˈtrɔp.po moˈdɛr.na per kweˈstɔ.pe.ra/</span><br><span class="pronuncia-guia">(PÊN-so ke la re-DJÍ-a FÓS-se um pó TRÓP-po mo-DÉR-na per ques-TÓ-pe-ra)</span></td><td>Acho que a direção foi um pouco moderna demais para esta ópera.</td></tr>
+    <tr><td>27. Non sono d'accordo, secondo me ha dato nuova vita a un classico. <button class="audio-btn" onclick="playAudio('Non sono d\'accordo, secondo me ha dato nuova vita a un classico.')">🔊</button></td><td><span class="ipa">/non ˈso.no dakˈkɔr.do seˈkon.do me a ˈda.to ˈnwɔ.va ˈvi.ta a un ˈklas.si.ko/</span><br><span class="pronuncia-guia">(Non SÔ-no dak-CÓR-do, se-CON-do me á DÁ-to NUÓ-va VÍ-ta a un CLÁS-si-co)</span></td><td>Não concordo, na minha opinião deu nova vida a um clássico.</td></tr>
+    <tr><td>28. Il baritono aveva una presenza scenica incredibile. <button class="audio-btn" onclick="playAudio('Il baritono aveva una presenza scenica incredibile.')">🔊</button></td><td><span class="ipa">/il baˈri.to.no aˈve.va ˈu.na preˈzɛn.tsa ˈʃɛ.ni.ka in.kreˈdi.bi.le/</span><br><span class="pronuncia-guia">(Il ba-RÍ-to-no a-VÊ-va Ú-na pre-ZÊN-tsa SHÉ-ni-ca in-cre-DÍ-bi-le)</span></td><td>O barítono tinha uma presença de palco incrível.</td></tr>
+    <tr><td>29. Hai mai visto un'opera al Teatro di San Carlo a Napoli? <button class="audio-btn" onclick="playAudio('Hai mai visto un\'opera al Teatro di San Carlo a Napoli?')">🔊</button></td><td><span class="ipa">/ˈai ˈmai ˈvi.sto uˈnɔ.pe.ra al teˈa.tro di san ˈkar.lo a ˈna.po.li/</span><br><span class="pronuncia-guia">(Ái mái VÍS-to u-NÓ-pe-ra al te-Á-tro di san CÁR-lo a NÁ-po-li?)</span></td><td>Você já viu uma ópera no Teatro di San Carlo em Nápoles?</td></tr>
+    <tr><td>30. No, ma mi piacerebbe moltissimo. <button class="audio-btn" onclick="playAudio('No, ma mi piacerebbe moltissimo.')">🔊</button></td><td><span class="ipa">/ˈnɔ ma mi pja.tʃeˈrɛb.be molˈtis.si.mo/</span><br><span class="pronuncia-guia">(Nó, ma mi pia-tche-RÉB-be mol-TÍS-si-mo)</span></td><td>Não, mas eu adoraria.</td></tr>
+    <tr><td>31. L'amore è il tema centrale che muove tutta la trama. <button class="audio-btn" onclick="playAudio('L\'amore è il tema centrale che muove tutta la trama.')">🔊</button></td><td><span class="ipa">/laˈmo.re ɛ il ˈtɛ.ma tʃenˈtra.le ke ˈmwɔ.ve ˈtut.ta la ˈtra.ma/</span><br><span class="pronuncia-guia">(La-MÔ-re é il TÉ-ma tchen-TRÁ-le ke MUÓ-ve TÚT-ta la TRÁ-ma)</span></td><td>O amor é o tema central que move todo o enredo.</td></tr>
+    <tr><td>32. In quella scena, la musica è un vulcano di emozioni. (Metafora) <button class="audio-btn" onclick="playAudio('In quella scena, la musica è un vulcano di emozioni.')">🔊</button></td><td><span class="ipa">/in ˈkwel.la ˈʃɛ.na la ˈmu.zi.ka ɛ um vulˈka.no di e.motˈtsjo.ni/</span><br><span class="pronuncia-guia">(In QUEL-la SHÉ-na, la MÚ-zi-ca é um vul-CÁ-no di e-mo-TSIÔ-ni)</span></td><td>Naquela cena, a música é um vulcão de emoções. (Metáfora)</td></tr>
+    <tr><td>33. L'intervallo dura venti minuti. Prendiamo un caffè? <button class="audio-btn" onclick="playAudio('L\'intervallo dura venti minuti. Prendiamo un caffè?')">🔊</button></td><td><span class="ipa">/lin.terˈval.lo ˈdu.ra ˈven.ti miˈnu.ti prenˈdja.mo un kafˈfɛ/</span><br><span class="pronuncia-guia">(Lin-ter-VÁL-lo DÚ-ra VÊN-ti mi-NÚ-ti. Pren-DIÁ-mo un caf-FÉ?)</span></td><td>O intervalo dura vinte minutos. Vamos tomar um café?</td></tr>
+    <tr><td>34. La voce del basso sembrava un tuono. (Similitudine) <button class="audio-btn" onclick="playAudio('La voce del basso sembrava un tuono.')">🔊</button></td><td><span class="ipa">/la ˈvo.tʃe del ˈbas.so semˈbra.va un ˈtwɔ.no/</span><br><span class="pronuncia-guia">(La VÔ-tche del BÁS-so sem-BRÁ-va un TUÔ-no)</span></td><td>A voz do baixo parecia um trovão. (Símile)</td></tr>
+    <tr><td>35. Quest'opera è rappresentata raramente. <button class="audio-btn" onclick="playAudio('Quest\'opera è rappresentata raramente.')">🔊</button></td><td><span class="ipa">/kweˈstɔ.pe.ra ɛ rap.pre.zenˈta.ta ra.raˈmen.te/</span><br><span class="pronuncia-guia">(Ques-TÓ-pe-ra é rap-pre-zen-TÁ-ta ra-ra-MÊN-te)</span></td><td>Esta ópera é raramente encenada.</td></tr>
+    <tr><td>36. È un peccato, perché la musica è sublime. <button class="audio-btn" onclick="playAudio('È un peccato, perché la musica è sublime.')">🔊</button></td><td><span class="ipa">/ɛ um pekˈka.to perˈke la ˈmu.zi.ka ɛ suˈbli.me/</span><br><span class="pronuncia-guia">(É um pec-CÁ-to, per-KÉ la MÚ-zi-ca é su-BLÍ-me)</span></td><td>É uma pena, porque a música é sublime.</td></tr>
+    <tr><td>37. Mi ha colpito molto il significato simbolico della scenografia. <button class="audio-btn" onclick="playAudio('Mi ha colpito molto il significato simbolico della scenografia.')">🔊</button></td><td><span class="ipa">/mi a kolˈpi.to ˈmol.to il siɲ.ɲi.fiˈka.to simˈbɔ.li.ko ˈdel.la ʃe.no.ɡraˈfi.a/</span><br><span class="pronuncia-guia">(Mi á col-PÍ-to MÓL-to il si-nhi-fi-CÁ-to sim-BÓ-li-co DÉL-la she-no-gra-FÍ-a)</span></td><td>Me impressionou muito o significado simbólico da cenografia.</td></tr>
+    <tr><td>38. Ogni personaggio rappresenta un'idea diversa. <button class="audio-btn" onclick="playAudio('Ogni personaggio rappresenta un\'idea diversa.')">🔊</button></td><td><span class="ipa">/ˈoɲ.ɲi per.soˈnad.dʒo rap.preˈzɛn.ta uˈni.dɛ.a diˈvɛr.sa/</span><br><span class="pronuncia-guia">(Ô-nhi per-so-NÁ-djo rap-pre-ZÊN-ta u-ni-DÉ-a di-VÉR-sa)</span></td><td>Cada personagem representa uma ideia diferente.</td></tr>
+    <tr><td>39. Ho comprato il programma di sala per leggere le note del regista. <button class="audio-btn" onclick="playAudio('Ho comprato il programma di sala per leggere le note del regista.')">🔊</button></td><td><span class="ipa">/ɔ komˈpra.to il proˈɡram.ma di ˈsa.la per ˈlɛd.dʒe.re le ˈnɔ.te del reˈdʒi.sta/</span><br><span class="pronuncia-guia">(Ó com-PRÁ-to il pro-GRÁM-ma di SÁ-la per LÉ-dje-re le NÓ-te del re-DJÍS-ta)</span></td><td>Comprei o programa para ler as notas do diretor.</td></tr>
+    <tr><td>40. È stata una serata indimenticabile. Dobbiamo tornarci. <button class="audio-btn" onclick="playAudio('È stata una serata indimenticabile. Dobbiamo tornarci.')">🔊</button></td><td><span class="ipa">/ɛ ˈsta.ta ˈu.na seˈra.ta in.di.men.tiˈka.bi.le dobˈbja.mo torˈnar.tʃi/</span><br><span class="pronuncia-guia">(É STÁ-ta Ú-na se-RÁ-ta in-di-men-ti-CÁ-bi-le. Dob-BIÁ-mo tor-NÁR-tchi)</span></td><td>Foi uma noite inesquecível. Temos que voltar lá.</td></tr>
+</table>
+
+<!-- Texto para Análise -->
+<h2>5. Texto para Análise: La Fenice di Venezia</h2>
+<p><strong>Leitura em Italiano:</strong></p>
+<p>
+Il Gran Teatro La Fenice di Venezia è uno dei teatri d'opera più famosi e importanti del mondo. Il suo nome, "La Fenice", che è l'uccello mitologico che rinasce dalle proprie ceneri, è una metafora perfetta della sua storia. Infatti, il teatro è stato distrutto da due incendi devastanti, il primo nel 1836 e il secondo, più recente, nel 1996. Ma, proprio come la fenice, è sempre rinato più splendido di prima. Molte delle più grandi opere italiane, come "Rigoletto" e "La Traviata" di Verdi, sono state rappresentate qui per la prima volta. Entrare alla Fenice non è solo assistere a uno spettacolo; è un viaggio nel cuore della storia della musica. L'acustica è considerata perfetta e l'interno, con i suoi ori e velluti rossi, è un capolavoro che toglie il fiato. Se ami l'opera, una serata alla Fenice è un sogno che deve diventare realtà.
+</p>
+<p><strong>Pergunta:</strong> Por que o nome "La Fenice" é uma metáfora para a história do teatro?</p>
+<ol type="A">
+  <li>Perché il teatro è specializzato in opere che parlano di uccelli mitologici.</li>
+  <li>Perché, come la fenice, il teatro è stato distrutto da incendi ed è sempre rinato dalle sue ceneri.</li>
+  <li>Perché il teatro è stato costruito con ceneri vulcaniche.</li>
+</ol>
+
+<!-- Exercícios -->
+<h2>6. Exercícios de Fixação 📝</h2>
+<div class="secao-exercicios">
+  <h4>Exercícios</h4>
+  <ol class="exercise-list">
+    <li>Identifique a figura de linguagem: "Il suo sorriso è un sole che illumina la stanza."</li>
+    <li>Explique a diferença entre `l'atto` e `la scena` em um contexto teatral.</li>
+    <li>Qual é o termo italiano para o texto de uma ópera?</li>
+    <li>Identifique a figura de linguagem: "Era così stanco che avrebbe potuto dormire per cent'anni."</li>
+    <li>Se um cantor é um "basso", que tipo de voz ele tem?</li>
+    <li>Explique o que significa a expressão "un colpo di scena".</li>
+    <li>Traduza para o italiano: "A voz dela é como veludo." (use `come`)</li>
+    <li>Qual é a função do `direttore d'orchestra`?</li>
+    <li>Explique o significado de "melodramma" no contexto da ópera.</li>
+    <li>Identifique a figura de linguagem: "O crudele, perché mi tormenti?" (Ó cruel, por que me atormentas?)</li>
+  </ol>
+</div>
+
+<!-- Pronúncia -->
+<h2>8. Pronúncia e Repetição 🔉</h2>
+<div class="nota-dica">
+  <h4>Dica de Pronúncia: L'Elisione e il Legamento</h4>
+  <p>Na linguagem poética e cantada, as regras de elisão e a união de palavras (<em>legamento</em>) são ainda mais importantes para manter o ritmo e a métrica.</p>
+  <p>Preste atenção a como as vogais finais são frequentemente "engolidas" ou fundidas com a vogal inicial da palavra seguinte. Isso é crucial no canto lírico.</p>
+  <ul>
+    <li>"Celest<strong>e A</strong>ida" -> si pronuncia "Celest<strong>ai</strong>da"</li>
+    <li>"Un<strong>a</strong> furtiv<strong>a</strong> lagrima" -> si pronuncia "Una furtivalágrima"</li>
+    <li>"Viss<strong>i</strong> d'art<strong>e</strong>, viss<strong>i</strong> d'amor<strong>e</strong>" -> A elisão com `di` (`d'`) é fundamental.</li>
+  </ul>
+   <p>Ouvir grandes cantores de ópera prestando atenção a como eles conectam as palavras é um exercício fantástico para entender a musicalidade intrínseca da língua italiana.</p>
+</div>
+
+<!-- Expressões culturais -->
+<h2>9. Expressões Culturais 🇮🇹</h2>
+<div class="bloco-cultural">
+  <h4>Il Loggione della Scala</h4>
+  <p>O Teatro alla Scala de Milão é talvez o teatro de ópera mais famoso do mundo. Dentro dele, o lugar mais temido e respeitado é o "loggione", a galeria mais alta e barata. Os "loggionisti" são considerados os conhecedores de ópera mais apaixonados e exigentes da Itália. A sua opinião é crucial para o sucesso de uma estreia. Se eles não gostam de um cantor ou de uma produção, não hesitam em vaiar ("fischiare") ruidosamente. Se, ao contrário, amam a performance, seus aplausos e gritos de "Bravo!" são os mais calorosos. Um cantor que conquista o "loggione" conquistou a Itália inteira. Esta tradição mostra o quão profundamente a ópera é uma arte popular e sentida, e não apenas um entretenimento de elite.</p>
+</div>
+
+<!-- Resumo -->
+<h2>10. Resumo da Aula 📑</h2>
+<ul>
+  <li>A <strong>linguagem poética e figurada</strong> é essencial para compreender textos literários e libretos de ópera.</li>
+  <li>As principais figuras de linguagem incluem a <strong>metáfora</strong> (comparação implícita), a <strong>símile</strong> (comparação explícita com `come`), a <strong>hipérbole</strong> (exagero) e a <strong>inversão</strong> (mudança na ordem das palavras).</li>
+  <li>O vocabulário específico do teatro e da música permite uma análise mais profunda e precisa de uma ópera.</li>
+</ul>
+
+<!-- Desafio -->
+<h2>11. Desafio da Aula 🚀</h2>
+<p>Descreva uma música ou um filme que te emocionou muito. Escreva 3 frases usando pelo menos duas figuras de linguagem diferentes que você aprendeu hoje. Exemplo: <em>"Quella canzone è una pugnalata al cuore. (metafora) Quando l'ascolto, i miei problemi sembrano leggeri come piume. (similitudine) Potrei ascoltarla mille volte di seguito! (iperbole)"</em>. <em>Buona scrittura!</em></p>
+
+<!-- Gabarito -->
+<h2>12. Gabarito 📝</h2>
+<div class="gabarito-section">
+  <h4>Seção 5: Texto para Análise</h4>
+  <p>Resposta correta: <strong>B</strong> (Perché, come la fenice, il teatro è stato distrutto da incendi ed è sempre rinato dalle sue ceneri.)</p>
+  <h4>Seção 6: Exercícios de Fixação</h4>
+  <ol>
+    <li>Metafora (Metáfora).</li>
+    <li>`L'atto` é uma das grandes divisões da ópera (Ato I, Ato II). `La scena` é uma subdivisão menor dentro de um ato.</li>
+    <li>Il libretto.</li>
+    <li>Iperbole (Hipérbole).</li>
+    <li>Ele tem uma voz muito grave (a mais grave entre as vozes masculinas).</li>
+    <li>Uma reviravolta inesperada no enredo.</li>
+    <li>La sua voce è come il velluto.</li>
+    <li>Reger a orquestra (dirigere l'orchestra).</li>
+    <li>Um drama musicado, o gênero principal da ópera italiana, focado em emoções intensas.</li>
+    <li>Apostrofe (Apóstrofe), pois o personagem se dirige diretamente a uma entidade ("Ó cruel").</li>
+  </ol>
+</div>
+
+</body>
+</html>
